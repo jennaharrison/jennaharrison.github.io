@@ -57,3 +57,7 @@ Keeping these responsibilities separate means that I can make changes to how pre
 Working on Class Detective helped me understand that design patterns and software design have practical applications that become much more important when building larger projects. It can be tempting to put everything into one component just to get an application working, but that approach can create problems and become confusing as more features are added.
 
 Just like cooking, having a good recipe and keeping your ingredients organized makes the entire process easier. Developers do not need to reinvent the wheel every time they encounter a familiar problem. They can use established patterns as a starting point, adapt them to their needs, and build something of their own. Ultimately, writing code that works is not the entire project. Writing code that is organized, reusable, and easy to maintain is just as important.
+
+## AI Use
+
+I used AI while writing to help me fix my grammar and to proofread.
