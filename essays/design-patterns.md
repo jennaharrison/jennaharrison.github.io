@@ -30,7 +30,7 @@ In software engineering, design patterns are generally divided into three catego
 
 You can think of these categories as different types of recipes. Creational patterns are like recipes that explain how to prepare something from individual ingredients. Structural patterns are like instructions for arranging those ingredients and combining them into a finished dish. Behavioral patterns are like instructions for how different parts of the cooking process work together. Each category has a different purpose, but they all help developers solve problems without having to start from scratch.
 
-### How Have I Used Design Patterns in my Own Code?
+## How Have I Used Design Patterns in my Own Code?
 
 Now that we have talked about recipes and how they relate to design patterns, let's look at something I have actually built. For my final project in ICS 314, I helped develop an application called Class Detective. Class Detective is a web application designed to help University of Hawaii students determine whether they meet the prerequisites for courses they want to take. Students can upload their transcripts, search for available courses, and check their eligibility based on their academic history.
 
