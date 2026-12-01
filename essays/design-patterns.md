@@ -16,7 +16,7 @@ A design pattern is a reusable solution to common software engineering problems.
 
 ## A Design Pattern is Kind of Like a Recipe
 
-<img class="img-fluid" src="../img/recipe.jpg" style="width: 50%;">
+<img class="img-fluid" src="../img/recipe2.jpg" style="width: 50%;">
 
 ### Following a Recipe is Easier Than Starting From Scratch
 
