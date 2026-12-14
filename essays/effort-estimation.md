@@ -41,6 +41,13 @@ If I were to do this again, I would probably use an actual timer or a tool like 
 
 I would also try not to focus so much on how my tracked time compared to everyone else's. I think it's important to remember that everyone works at a different pace, and experience can make a big difference in how long something takes. I would rather use the data to improve my future estimates and help with project planning than use it to measure how much I am contributing compared to other people.
 
+## Milestone Tracking
+<img class="img-fluid" src="../img/milestone1.png" style="width: 50%;">
+
+<img class="img-fluid" src="../img/milestone2.png" style="width: 50%;">
+
+<img class="img-fluid" src="../img/milestone3.png" style="width: 50%;">
+
 ## AI Usage
 
 I did not use any AI tools to estimate, track, or record my time spent working on project issues. I did not use AI for any part of the actual effort estimation or tracking process. I did, however, use AI to help me rearrange my thoughts for this essay and correct my grammar.
