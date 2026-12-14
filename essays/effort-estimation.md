@@ -3,7 +3,7 @@ layout: essay
 type: essay
 title: "My Experience With Effort Estimation and Tracking"
 # All dates must be YYYY-MM-DD format!
-date: 2026-10-12
+date: 2026-12-12
 published: true
 labels:
   - Software Development
