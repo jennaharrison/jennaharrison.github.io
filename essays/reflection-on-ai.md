@@ -271,3 +271,7 @@ At the same time, I learned that AI is not always reliable. It can misunderstand
 I think the most important lesson from this experience is that AI is only as useful as the person using it. If students blindly copy and paste generated solutions, they lose the opportunity to develop their own skills. However, if they take the time to review, understand, and test the suggestions, AI can be an incredibly powerful learning tool.
 
 My recommendation for future software engineering courses would be to encourage the use of AI while still emphasizing independent problem-solving and a strong understanding of programming fundamentals. AI should help students become better developers, not replace the need to become developers in the first place.
+
+## AI Usage
+
+I used AI to help me rearrange my thoughts for this essay and correct my grammar.
