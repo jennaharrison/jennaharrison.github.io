@@ -4,7 +4,7 @@ type: essay
 title: "When More Rules Means Less Mistakes"
 # All dates must be YYYY-MM-DD format!
 date: 2026-09-06
-published: true
+published: false
 labels:
   - TypeScript
   - JavaScript
