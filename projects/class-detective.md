@@ -9,6 +9,7 @@ labels:
   - ICS 314
   - Web Development
   - UH Manoa
+  - Software Engineering
 summary: "Class Detective is a web application that helps University of Hawaii students determine their eligibility for courses by comparing their academic transcripts against course prerequisites. It provides course browsing, detailed course information, and eligibility results to make academic planning and registration easier."
 ---
 
