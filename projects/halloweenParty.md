@@ -4,7 +4,7 @@ type: project
 image: img/halloweenParty-icon.jpg
 title: "Halloween Party"
 date: 2023
-published: true
+published: false
 labels:
   - Teamwork
   - Planning
