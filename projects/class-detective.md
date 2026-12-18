@@ -17,7 +17,7 @@ summary: "Class Detective is a web application that helps University of Hawaii s
 
 Class Detective is a web application I helped develop for my Software Engineering class (ICS314) to help University of Hawaii students determine whether they meet the prerequisites for courses they are interested in taking. Students can browse available courses, search and filter by different criteria, view detailed course information, and check their eligibility using their academic transcripts. The application compares a student's completed coursework against the prerequisites of a selected course and helps identify which requirements they have already fulfilled and which ones they still need. The goal is to make course planning easier and help students make more informed decisions when registering for classes.
 
-![Class Detective Home Page](./images/class-detective/class-detective.png)
+![Class Detective Home Page](./images/class-detective/class-detective2.png)
 
 ## My Contributions
 
