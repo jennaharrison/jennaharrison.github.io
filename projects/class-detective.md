@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/class-detective/class-detective2.png
+image: img/class-detective/class-detective3.png
 title: "Class Detective"
 date: 2026
 published: true
