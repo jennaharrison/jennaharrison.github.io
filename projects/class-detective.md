@@ -34,7 +34,7 @@ Through developing Class Detective, I gained experience working with a full web 
 - Next.js
 - React
 - TypeScript
-- Tailwind CSS
+- CSS
 - Prisma
 - PostgreSQL
 
