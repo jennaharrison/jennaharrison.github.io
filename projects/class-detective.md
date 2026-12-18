@@ -49,3 +49,6 @@ Through developing Class Detective, I gained experience working with a full web 
 ### Course Filters
 <img class="img-fluid" src="../img/class-detective/course-filters.png" style="width: 75%;">
 
+### Project Homepage
+[Class Detective Github Homepage](https://class-detective.github.io/)
+
